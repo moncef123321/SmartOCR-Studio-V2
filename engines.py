@@ -73,14 +73,41 @@ def recognize(img,engine,language='Français',kind='printed',psm=3,dictionary=No
 
 @lru_cache(maxsize=1)
 def structure():
+    import paddle
     from paddleocr import PPStructureV3
-    return PPStructureV3(device='cpu',use_doc_orientation_classify=False,use_doc_unwarping=False,use_textline_orientation=False)
 
+    paddle.set_device("cpu")
+
+    return PPStructureV3(
+        device="cpu",
+        precision="fp32",
+        enable_mkldnn=False,
+        use_doc_orientation_classify=False,
+        use_doc_unwarping=False,
+        use_textline_orientation=False,
+        use_formula_recognition=False,
+        use_seal_recognition=False,
+        use_chart_recognition=False,
+        use_table_recognition=True
+    )
 def extract_tables(img):
-    tables=[]
-    for r in structure().predict(cv2.cvtColor(rgb(img),cv2.COLOR_RGB2BGR)):
-        d=r.json; d=d.get('res',d)
-        tables.extend(t['pred_html'] for t in d.get('table_res_list',[]) if t.get('pred_html'))
+    import paddle
+    paddle.set_device("cpu")
+
+    tables = []
+
+    image = cv2.cvtColor(rgb(img), cv2.COLOR_RGB2BGR)
+
+    for r in structure().predict(image):
+        d = r.json
+        d = d.get("res", d)
+
+        tables.extend(
+            t["pred_html"]
+            for t in d.get("table_res_list", [])
+            if t.get("pred_html")
+        )
+
     return tables
 @lru_cache(maxsize=1)
 def corrector():
