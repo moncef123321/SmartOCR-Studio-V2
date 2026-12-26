@@ -47,7 +47,28 @@ Developed as a collaborative engineering project at SUPMTI Rabat.
 | Data Analysis | Pandas, NumPy |
 | Visualization | Streamlit, Plotly |
 | Testing | Unit tests, OCR benchmarks |
+## Application Screenshots
 
+### Home Interface
+![Home](screenshots/home.png)
+
+### Image Preprocessing
+![Preprocessing](screenshots/preprocessing.png)
+
+### OCR Engine Comparison
+![OCR Comparison](screenshots/ocr-comparison.png)
+
+### Table Extraction & CSV Export
+![Table Extraction](screenshots/table-extraction.png)
+
+### Intelligent Text Correction
+![Text Correction](screenshots/text-correction.png)
+
+### OCR Performance Dashboard
+![Performance Dashboard](screenshots/dashboard-performance.png)
+
+### Processing Time & Error Analysis
+![Error Analysis](screenshots/dashboard-errors.png)
 ## System Architecture
 
 ```mermaid
