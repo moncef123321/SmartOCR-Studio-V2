@@ -1,0 +1,678 @@
+﻿image,source,condition,language,engine,mode,kind,status,CER,WER,substitutions,deletions,insertions,word_substitutions,word_deletions,word_insertions,characters,words,ocr_seconds,preprocess_seconds,total_seconds,wall_seconds,prediction,reference,granularity,precision,recall,F1,TP,FP,FN
+doc0_0.png,synthetic,Normale,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.2714362250000022,9.714699999108234e-05,0.2715333719999933,0.27522058799999627,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_0.png,synthetic,Normale,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.18679167599998436,0.17086051799998359,0.35765219399996795,0.36088759000000437,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_0.png,synthetic,Normale,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.16306930600001124,0.15327823999999168,0.3163475460000029,0.3195638729999928,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_0.png,synthetic,Normale,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.23067628499998705,0.12684927700001936,0.3575255620000064,0.3608233620000192,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_1.png,synthetic,Floue,Français,Tesseract,Original,printed,ok,0.2077922077922078,0.5714285714285714,5,9,2,6,2,0,77,14,0.2213362640000014,9.517399999481313e-05,0.2214314379999962,0.22450458899999148,"facture de dernonstr ation
+Produft clavier USB
+Quentte 12
+tai 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.5833333333333334,0.5,0.5384615384615384,7,5,7
+doc0_1.png,synthetic,Floue,Français,Tesseract,Sans redressement,printed,ok,0.19480519480519481,0.5714285714285714,9,6,0,8,0,0,77,14,0.16312154999999962,0.1268544509999856,0.2899760009999852,0.292918243999992,"facture Ce Cemonstraton
+Produt : Clarer USD
+Quar!'e : 12
+tal : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,1.0,1.0,1.0,14,0,0
+doc0_1.png,synthetic,Floue,Français,Tesseract,Sans binarisation,printed,ok,0.45454545454545453,0.5,3,31,1,2,5,0,77,14,0.14461654699999826,0.11813851499999828,0.26275506199999654,0.2650539569999921,"Produit clavier USB
+Querntte : 12
+tait 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.6666666666666666,0.42857142857142855,0.5217391304347826,6,3,8
+doc0_1.png,synthetic,Floue,Français,Tesseract,Complet,printed,ok,0.19480519480519481,0.5714285714285714,9,6,0,8,0,0,77,14,0.15931558500000165,0.09772433999998498,0.2570399249999866,0.2602708240000027,"facture Ce Cemonstraton
+Produt : Clarer USD
+Quar!'e : 12
+tal : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,1.0,1.0,1.0,14,0,0
+doc0_2.png,synthetic,Sombre,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.21138852300001076,9.670599999367369e-05,0.21148522900000444,0.21474054399999432,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_2.png,synthetic,Sombre,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.15702802800001336,0.10425328200000195,0.2612813100000153,0.26463475399998515,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_2.png,synthetic,Sombre,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.23239795699998922,0.11657613799999922,0.34897409499998844,0.3623654170000066,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_2.png,synthetic,Sombre,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.21149228300001255,0.17076090200001204,0.3822531850000246,0.3856944910000095,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_3.png,synthetic,Bruitée,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.544286416999995,0.00010424699999589393,0.5443906639999909,0.5476308970000048,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_3.png,synthetic,Bruitée,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.22500331499998083,0.1646866179999904,0.38968993299997123,0.41358766599998376,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_3.png,synthetic,Bruitée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.26716200699999604,0.13654615199999398,0.40370815899999,0.40709509300000946,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_3.png,synthetic,Bruitée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.1759835220000241,0.11643431300001339,0.2924178350000375,0.29601658900000416,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_4.png,synthetic,Inclinée,Français,Tesseract,Original,printed,ok,1.0,1.0,0,77,0,0,14,0,77,14,0.1669368400000053,0.00010498899999333844,0.16704182899999864,0.16708709700000668,,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.0,0.0,0.0,0,0,14
+doc0_4.png,synthetic,Inclinée,Français,Tesseract,Sans redressement,printed,ok,1.0,1.0,0,77,0,0,14,0,77,14,0.171816041999989,0.10486794900000973,0.27668399099999874,0.2767308909999997,,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.0,0.0,0.0,0,0,14
+doc0_4.png,synthetic,Inclinée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.15312310299998444,0.14204744200000619,0.2951705449999906,0.298473242,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,0.7857142857142857,0.7857142857142857,0.7857142857142857,11,3,3
+doc0_4.png,synthetic,Inclinée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,77,14,0.1873450840000146,0.16999629899999036,0.35734138300000495,0.36058864699998594,"Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD","Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD",word,1.0,1.0,1.0,14,0,0
+doc1_0.png,synthetic,Normale,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.23877214399999502,9.376100001645682e-05,0.23886590500001148,0.2470539950000159,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_0.png,synthetic,Normale,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.24281764500000236,0.16156233099999895,0.4043799760000013,0.4094610219999879,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_0.png,synthetic,Normale,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.23774728499998332,0.14058421699999712,0.37833150199998045,0.38370113400000605,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_0.png,synthetic,Normale,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.21072129200001655,0.14781379799998717,0.3585350900000037,0.36340573900000095,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_1.png,synthetic,Floue,Français,Tesseract,Original,printed,ok,0.28865979381443296,0.4666666666666667,3,25,0,3,4,0,97,15,0.19006278800000587,0.00011621499999137086,0.19017900299999724,0.19505767499998683,"Controte du maternel informatique
+Dete : 15 novembre 2026
+Statut termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8181818181818182,0.6,0.6923076923076923,9,2,6
+doc1_1.png,synthetic,Floue,Français,Tesseract,Sans redressement,printed,ok,0.21649484536082475,0.6,16,5,0,8,1,0,97,15,0.1663697959999979,0.15320534299999622,0.3195751389999941,0.3245658110000136,"Pospon Ce mar'enance
+Cor:rc'e Cu materiel ir'omatique
+Ds°e : 15 novembre 2026
+Statut :termne","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,1.0,0.9333333333333333,0.9655172413793104,14,0,1
+doc1_1.png,synthetic,Floue,Français,Tesseract,Sans binarisation,printed,ok,0.3711340206185567,0.6,7,28,1,6,3,0,97,15,0.18537088799999424,0.15860842500001127,0.3439793130000055,0.34770435500001895,"Cortroie Guy mater réormatique
+Dete : 15 novembre 2026
+Stats : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.6666666666666666,0.5333333333333333,0.5925925925925926,8,4,7
+doc1_1.png,synthetic,Floue,Français,Tesseract,Complet,printed,ok,0.21649484536082475,0.6,16,5,0,8,1,0,97,15,0.17248086700001863,0.18319649500000423,0.35567736200002287,0.36029599299999404,"Pospon Ce mar'enance
+Cor:rc'e Cu materiel ir'omatique
+Ds°e : 15 novembre 2026
+Statut :termne","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,1.0,0.9333333333333333,0.9655172413793104,14,0,1
+doc1_2.png,synthetic,Sombre,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.20970070199999213,9.873900000911817e-05,0.20979944100000125,0.21470917100000975,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_2.png,synthetic,Sombre,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.21972126299999672,0.12895757100000083,0.34867883399999755,0.3540539739999815,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_2.png,synthetic,Sombre,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.17194258000000673,0.16714838499999018,0.3390909649999969,0.34406848700001547,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_2.png,synthetic,Sombre,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.1759831189999943,0.12569462400000475,0.30167774299999905,0.3066712789999997,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_3.png,synthetic,Bruitée,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.5710199520000003,9.493299998553084e-05,0.5711148849999859,0.5769108699999776,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_3.png,synthetic,Bruitée,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.1741539520000117,0.14280327699998452,0.31695722899999623,0.32216575900000066,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_3.png,synthetic,Bruitée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.3469913419999955,0.16895699100001593,0.5159483330000114,0.5209204760000148,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_3.png,synthetic,Bruitée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.22826893999999243,0.14158581300000606,0.3698547529999985,0.3747682270000041,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_4.png,synthetic,Inclinée,Français,Tesseract,Original,printed,ok,1.0,1.0,0,97,0,0,15,0,97,15,0.15030634400000054,9.008600000015576e-05,0.1503964300000007,0.1504444029999945,,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.0,0.0,0.0,0,0,15
+doc1_4.png,synthetic,Inclinée,Français,Tesseract,Sans redressement,printed,ok,1.0,1.0,0,97,0,0,15,0,97,15,0.10998864399999775,0.09889188199997534,0.2088805259999731,0.20892907899997226,,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.0,0.0,0.0,0,0,15
+doc1_4.png,synthetic,Inclinée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.17119780799998807,0.1275185169999986,0.2987163249999867,0.3036507420000021,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,0.8666666666666667,0.8666666666666667,0.8666666666666667,13,2,2
+doc1_4.png,synthetic,Inclinée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,97,15,0.1892554210000128,0.11843819300000291,0.3076936140000157,0.3125386359999993,"Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine","Rapport de maintenance
+Controle du materiel informatique
+Date : 15 novembre 2026
+Statut : termine",word,1.0,1.0,1.0,15,0,0
+doc2_0.png,synthetic,Normale,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.18622069200000624,0.00010391600000048129,0.18632460800000672,0.19008591700000466,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_0.png,synthetic,Normale,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.19787233800002468,0.10297817000000009,0.3008505080000248,0.30499900900002785,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_0.png,synthetic,Normale,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.17622696700001939,0.10728750399999853,0.2835144710000179,0.28754794900001457,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_0.png,synthetic,Normale,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.18289130100001216,0.1503435859999911,0.33323488700000325,0.33689565299999913,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_1.png,synthetic,Floue,Français,Tesseract,Original,printed,ok,0.20238095238095238,0.5714285714285714,8,9,0,7,1,0,84,14,0.1845309210000039,9.524400002192124e-05,0.18462616500002582,0.18795863700000837,"formulaire de br ason
+Retererce DOC 2026
+Servue logntique
+Nombre de cols 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.15384615384615385,0.14285714285714285,0.14814814814814817,2,11,12
+doc2_1.png,synthetic,Floue,Français,Tesseract,Sans redressement,printed,ok,0.39285714285714285,0.7857142857142857,25,6,2,9,0,2,84,14,0.1668831759999989,0.10546984499998757,0.2723530209999865,0.27593376699999794,"Formu'are Ce Lits 10n
+Pe'ererce : DOC 2026
+Senle 155 11<ue
+homrbère Ce cc°3 : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8125,0.9285714285714286,0.8666666666666666,13,3,1
+doc2_1.png,synthetic,Floue,Français,Tesseract,Sans binarisation,printed,ok,0.2261904761904762,0.5,10,8,1,6,0,1,84,14,0.15632853900001464,0.0957924809999895,0.25212102000000414,0.25558885699999223,"lorrmiare de ter enon
+fReterence : DOC 2026
+Servce logtque
+Nombre de cos : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.4,0.42857142857142855,0.4137931034482759,6,9,8
+doc2_1.png,synthetic,Floue,Français,Tesseract,Complet,printed,ok,0.39285714285714285,0.7857142857142857,25,6,2,9,0,2,84,14,0.15314385100001005,0.10975860799999282,0.26290245900000286,0.26650926400000685,"Formu'are Ce Lits 10n
+Pe'ererce : DOC 2026
+Senle 155 11<ue
+homrbère Ce cc°3 : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8125,0.9285714285714286,0.8666666666666666,13,3,1
+doc2_2.png,synthetic,Sombre,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.17886512300000845,9.754699999575678e-05,0.1789626700000042,0.18267351200000803,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_2.png,synthetic,Sombre,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.16750561399999242,0.13271117799999388,0.3002167919999863,0.3040218849999974,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_2.png,synthetic,Sombre,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.1683719300000064,0.10232560700001159,0.270697537000018,0.2743807370000013,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_2.png,synthetic,Sombre,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.16459091999999487,0.10500398299998892,0.2695949029999838,0.2733965029999865,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_3.png,synthetic,Bruitée,Français,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.5525985159999891,0.00012550899998586829,0.552724024999975,0.5564509609999959,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_3.png,synthetic,Bruitée,Français,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.15621575900001972,0.09782447300000285,0.25404023200002257,0.2577379550000103,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_3.png,synthetic,Bruitée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.27071352999999476,0.1445590429999868,0.41527257299998155,0.4190680929999928,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_3.png,synthetic,Bruitée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.1566489420000039,0.12801299700001323,0.28466193900001713,0.2886319430000128,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_4.png,synthetic,Inclinée,Français,Tesseract,Original,printed,ok,0.35714285714285715,0.5,7,11,12,4,1,2,84,14,0.19544571000000133,0.0002069220000180394,0.19565263200001937,0.20001403500000947,"\aire de jivraison
+Formu
+DOC 2026
+Reference :
+Service Jogistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.7333333333333333,0.7857142857142857,0.7586206896551724,11,4,3
+doc2_4.png,synthetic,Inclinée,Français,Tesseract,Sans redressement,printed,ok,0.42857142857142855,0.6428571428571429,13,11,12,6,1,2,84,14,0.16039279500000703,0.10452865700000302,0.26492145200001005,0.26938998500000366,"jaire de juyraison
+Formu
+DOC 2026
+Reference :
+service Jogistiau®
+nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8,0.8571428571428571,0.8275862068965518,12,3,2
+doc2_4.png,synthetic,Inclinée,Français,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.1690031200000135,0.1107031319999976,0.2797062520000111,0.28421301400001653,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,0.8571428571428571,0.8571428571428571,0.8571428571428571,12,2,2
+doc2_4.png,synthetic,Inclinée,Français,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,84,14,0.15675570299998753,0.10580737399999407,0.2625630769999816,0.26635345899998697,"Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25","Formulaire de livraison
+Reference : DOC 2026
+Service logistique
+Nombre de colis : 25",word,1.0,1.0,1.0,14,0,0
+doc3_0.png,synthetic,Normale,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.173675271999997,9.113699999829805e-05,0.1737664089999953,0.1758081250000032,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_0.png,synthetic,Normale,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.15635365800000045,0.10379509099999495,0.2601487489999954,0.262104346000001,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_0.png,synthetic,Normale,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.162687032000008,0.1455596099999923,0.3082466420000003,0.31025020100000233,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_0.png,synthetic,Normale,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.1685077139999862,0.10761860300002013,0.27612631700000634,0.2783718100000101,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_1.png,synthetic,Floue,English,Tesseract,Original,printed,ok,0.4,0.45454545454545453,6,18,0,3,2,0,60,11,0.1688183120000133,9.192800001756041e-05,0.16891024000003085,0.1704034000000263,"Ocetvery note
+Quentiy : 12
+Wtal : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.4444444444444444,0.36363636363636365,0.39999999999999997,4,5,7
+doc3_1.png,synthetic,Floue,English,Tesseract,Sans redressement,printed,ok,0.3333333333333333,0.8181818181818182,9,10,1,9,0,0,60,11,0.18781553100001247,0.12627835300000356,0.31409388400001603,0.31582559299999957,"Oe very ncte
+OPK wrest
+Quarity : 32
+Total: 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.7272727272727273,0.7272727272727273,0.7272727272727273,8,3,3
+doc3_1.png,synthetic,Floue,English,Tesseract,Sans binarisation,printed,ok,0.5166666666666667,0.6363636363636364,9,22,0,3,4,0,60,11,0.15716692299997703,0.11047280500000056,0.2676397279999776,0.2692823429999862,"Ocevery note
+Quertay 12
+Weta! 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.7142857142857143,0.45454545454545453,0.5555555555555556,5,2,6
+doc3_1.png,synthetic,Floue,English,Tesseract,Complet,printed,ok,0.3333333333333333,0.8181818181818182,9,10,1,9,0,0,60,11,0.15459678899998153,0.14613950500000783,0.30073629399998936,0.30275264299999094,"Oe very ncte
+OPK wrest
+Quarity : 32
+Total: 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.7272727272727273,0.7272727272727273,0.7272727272727273,8,3,3
+doc3_2.png,synthetic,Sombre,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.16713344200002211,0.00010275500000034299,0.16723619700002246,0.16924268099998585,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_2.png,synthetic,Sombre,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.14748440100001403,0.10384031899999968,0.2513247200000137,0.2532970019999823,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_2.png,synthetic,Sombre,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.15805395000001,0.10068787800000223,0.2587418280000122,0.26104372700001477,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_2.png,synthetic,Sombre,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.18434160600000382,0.14337519400001497,0.3277168000000188,0.32994615000001204,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_3.png,synthetic,Bruitée,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.5117425850000075,9.057699998038515e-05,0.5118331619999879,0.5140078279999898,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_3.png,synthetic,Bruitée,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.150372343000015,0.1152530089999857,0.2656253520000007,0.2676908549999837,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_3.png,synthetic,Bruitée,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.26138107500000274,0.09933494899999573,0.36071602399999847,0.36268458099999634,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_3.png,synthetic,Bruitée,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.14703593599998044,0.12976287499998307,0.2767988109999635,0.27879395699997644,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_4.png,synthetic,Inclinée,English,Tesseract,Original,printed,ok,1.0,1.0,0,60,0,0,11,0,60,11,0.12997155800002247,9.318099998267826e-05,0.13006473900000515,0.13010651199999756,,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.0,0.0,0.0,0,0,11
+doc3_4.png,synthetic,Inclinée,English,Tesseract,Sans redressement,printed,ok,0.35,0.8181818181818182,6,14,1,7,2,0,60,11,0.13983125799998675,0.09890837700001498,0.23873963500000173,0.24043684299999768,"pelivery ""° te
+office supplies
+qotal : 240° MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.6666666666666666,0.5454545454545454,0.6,6,3,5
+doc3_4.png,synthetic,Inclinée,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.14481908499999463,0.12306820500000981,0.26788729000000444,0.2698339840000017,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.8181818181818182,0.8181818181818182,0.8181818181818182,9,2,2
+doc3_4.png,synthetic,Inclinée,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,60,11,0.146410158000009,0.1391716739999822,0.2855818319999912,0.2877457820000018,"Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD","Delivery note
+Office supplies
+Quantity : 12
+Total : 2400 MAD",word,0.9090909090909091,0.9090909090909091,0.9090909090909091,10,1,1
+doc4_0.png,synthetic,Normale,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.1874529799999891,0.00010051099999941471,0.18755349099998853,0.19190346700000305,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_0.png,synthetic,Normale,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.19355615300003137,0.12698636100000726,0.32054251400003864,0.3250952140000152,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_0.png,synthetic,Normale,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.1695906159999936,0.10191265399998883,0.2715032699999824,0.2761405889999651,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_0.png,synthetic,Normale,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.16551795700002003,0.10856229500001291,0.27408025200003294,0.27860828600000787,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_1.png,synthetic,Floue,English,Tesseract,Original,printed,ok,0.12087912087912088,0.46153846153846156,3,8,0,4,2,0,91,13,0.1949470280000014,9.784799999579263e-05,0.1950448759999972,0.1991492910000261,"Mantenane report
+Computer equipment impection
+Date 15 November 2026
+Matus compieted","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.9090909090909091,0.7692307692307693,0.8333333333333333,10,1,3
+doc4_1.png,synthetic,Floue,English,Tesseract,Sans redressement,printed,ok,0.26373626373626374,0.9230769230769231,18,4,2,10,1,1,91,13,0.19786822100002155,0.12833745099999305,0.3262056720000146,0.3308646030000091,"Ma rienance report
+Comrovier equ omer’ impection
+Oste: 1S Moaverder 2026
+Status: comoeted","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_1.png,synthetic,Floue,English,Tesseract,Sans binarisation,printed,ok,0.17582417582417584,0.5384615384615384,4,11,1,5,2,0,91,13,0.17652559700002257,0.10076036799995336,0.27728596499997593,0.2812023959999692,"Mawtenane report
+Computer equpmernt mpecton
+Date 15 November 2026
+Matus compteted","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.9090909090909091,0.7692307692307693,0.8333333333333333,10,1,3
+doc4_1.png,synthetic,Floue,English,Tesseract,Complet,printed,ok,0.26373626373626374,0.9230769230769231,18,4,2,10,1,1,91,13,0.17762028700002475,0.10576179600002433,0.2833820830000491,0.28771650500004853,"Ma rienance report
+Comrovier equ omer’ impection
+Oste: 1S Moaverder 2026
+Status: comoeted","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_2.png,synthetic,Sombre,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.19899848099998962,9.360100000321836e-05,0.19909208199999284,0.2034323330000234,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_2.png,synthetic,Sombre,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.1650275199999669,0.1284078770000292,0.2934353969999961,0.29769749000001866,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_2.png,synthetic,Sombre,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.17960225000001628,0.10423641900001712,0.2838386690000334,0.2883346250000045,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_2.png,synthetic,Sombre,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.17330076799999006,0.10596807899997884,0.2792688469999689,0.28354874699999755,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_3.png,synthetic,Bruitée,English,Tesseract,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.5812852549999548,9.342999999262247e-05,0.5813786849999474,0.5857351209999706,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_3.png,synthetic,Bruitée,English,Tesseract,Sans redressement,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.18397513000002164,0.1629680699999767,0.34694319999999834,0.3514373129999626,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_3.png,synthetic,Bruitée,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.32615824699996665,0.162510951999991,0.48866919899995764,0.49309831400000803,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_3.png,synthetic,Bruitée,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.1693998839999722,0.12615347800004884,0.295553362000021,0.29998019399999976,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_4.png,synthetic,Inclinée,English,Tesseract,Original,printed,ok,1.0,1.0,0,91,0,0,13,0,91,13,0.13668040900000733,9.770699995215182e-05,0.13677811599995948,0.1368659179999554,,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.0,0.0,0.0,0,0,13
+doc4_4.png,synthetic,Inclinée,English,Tesseract,Sans redressement,printed,ok,1.0,1.0,0,91,0,0,13,0,91,13,0.11647241500003247,0.10436565399999154,0.220838069000024,0.22088653200000863,,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.0,0.0,0.0,0,0,13
+doc4_4.png,synthetic,Inclinée,English,Tesseract,Sans binarisation,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.17830245000004652,0.1426666549999709,0.3209691050000174,0.32544736400001284,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,0.8461538461538461,0.8461538461538461,0.8461538461538461,11,2,2
+doc4_4.png,synthetic,Inclinée,English,Tesseract,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,91,13,0.171507159999976,0.11278970000000754,0.28429685999998355,0.28901661300000114,"Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed","Maintenance report
+Computer equipment inspection
+Date : 15 November 2026
+Status : completed",word,1.0,1.0,1.0,13,0,0

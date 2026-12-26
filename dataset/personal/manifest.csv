@@ -1,0 +1,7 @@
+image,reference,condition,language,boxes,source,granularity,kind
+0000.png,0000.txt,Réelle,Français,,personal,none,printed
+0001.png,0001.txt,Réelle,Français,,personal,none,printed
+0002.png,0002.txt,Réelle,English,,personal,none,printed
+0003.png,0003.txt,Réelle,Arabe,,personal,none,printed
+0004.png,0004.txt,Réelle,English,,personal,none,handwritten
+0005.png,0005.txt,Réelle,Français,,personal,none,printed

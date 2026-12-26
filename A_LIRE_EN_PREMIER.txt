@@ -1,0 +1,28 @@
+SMARTOCR STUDIO V2 - PROJET COMPUTER VISION
+Ayoub Benyane et Moncef El Madi | Encadrant : Omari Mounir
+SUPMTI - 2026-2027
+
+DEMARRAGE RAPIDE (Windows 64 bits)
+1. Extraire tout le ZIP dans un dossier local.
+2. Installer Python 3.12 64 bits (https://www.python.org/downloads/windows/) si absent.
+   Pour Tesseract, installer aussi le logiciel OCR et les langues eng, fra, ara.
+   Voir https://tesseract-ocr.github.io/tessdoc/Installation.html
+3. Double-cliquer sur INSTALLER.bat (une fois ; Internet requis).
+4. Double-cliquer sur LANCER.bat. Le navigateur s'ouvre normalement.
+   Sinon ouvrir http://localhost:8501. Garder la console ouverte.
+5. Au premier appel de chaque moteur IA, les poids sont telecharges.
+   TrOCR attend une seule ligne anglaise ; PPStructureV3 et la correction
+   intelligente peuvent aussi necessiter des telechargements importants.
+
+LIVRABLES
+- docs/Rapport_SmartOCR_Studio_V2.pdf (18 pages)
+- docs/Presentation_SmartOCR_17_slides.pptx (17 slides)
+- app.py, core.py, engines.py, benchmark.py : code source
+- demo_ocr_R2018a.m : demonstration MATLAB (licence et toolboxes requises)
+- dataset/ : images et annotations ; results/ : 536 essais historiques
+- README.md : guide detaille et limites de reproductibilite
+
+Les bibliotheques et les poids IA ne sont pas inclus dans le ZIP.
+Le Dashboard utilise les CSV fournis, sans relancer les 536 essais.
+Les scripts Windows ont ete prepares a partir des versions utilisees sur
+le second PC ; leur execution integrale sur un PC vierge reste a valider.

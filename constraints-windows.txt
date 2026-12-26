@@ -1,0 +1,8 @@
+# Versions choisies pour conserver NumPy 1.x (Windows, Python 3.12 64 bits).
+numpy==1.26.4
+pyarrow==20.0.0
+opencv-python<4.12
+opencv-python-headless<4.12
+opencv-contrib-python<4.12
+opencv-contrib-python-headless<4.12
+paddlepaddle==3.2.0

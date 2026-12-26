@@ -1,0 +1,300 @@
+﻿image,source,condition,language,engine,mode,kind,status,CER,WER,substitutions,deletions,insertions,word_substitutions,word_deletions,word_insertions,characters,words,ocr_seconds,preprocess_seconds,total_seconds,wall_seconds,prediction,reference,granularity
+0000.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.4594594594594595,0.8333333333333334,11,6,0,5,0,0,37,6,0.3210882998537272,0.0004195999354124069,0.32150789978913963,0.32331379991956055,He Joe doe Ly ieat{ay}-nook Lec,He rose from his breakfast-nook bench,word
+0000.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.5405405405405406,0.8333333333333334,15,5,0,5,0,0,37,6,0.18591560004279017,0.2230263000819832,0.4089419001247734,0.41059900005348027,He Joe doe Ly bieatley-qeok Macc,He rose from his breakfast-nook bench,word
+0000.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.5675675675675675,1.0,17,4,0,6,0,0,37,6,1.5127485999837518,0.00014420016668736935,1.5128928001504391,10.717042800039053,"Hz
+Josq  40 Lj
+biqaklcx-nook
+Lseed",He rose from his breakfast-nook bench,region
+0000.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.5405405405405406,1.0,17,2,1,6,0,0,37,6,1.3358861999586225,0.25232640001922846,1.588212599977851,1.5900355998892337,"Hz
+Ioso $oxx Lj
+biqakfcx-nook
+Lsecdl",He rose from his breakfast-nook bench,region
+0000.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.8918918918918919,1.3333333333333333,28,3,2,6,0,2,37,6,1.7438688001129776,9.820004925131798e-05,1.743967000162229,16.62635329994373,"
+bieakfast-nook
+le
+c1
+He
+lose
+1Ou
+J
+C",He rose from his breakfast-nook bench,region
+0000.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.5945945945945946,1.0,6,10,6,6,0,0,37,6,1.081713299965486,0.2653384997975081,1.347051799762994,1.3489089999347925,"fou Lis
+beakfast-noot
+beld
+e
+lose",He rose from his breakfast-nook bench,region
+0000.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.0,0.0,0,0,0,0,0,0,37,6,12.191659900126979,0.00010799989104270935,12.191767900018021,20.28354169987142,He rose from his breakfast-nook bench,He rose from his breakfast-nook bench,none
+0000.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.0,0.0,0,0,0,0,0,0,37,6,5.559956799959764,0.21316080004908144,5.773117600008845,5.774748499970883,He rose from his breakfast-nook bench,He rose from his breakfast-nook bench,none
+0001.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.6388888888888888,1.1428571428571428,16,3,4,7,0,1,36,7,0.22224060003645718,0.0002258999738842249,0.2224665000103414,0.22496700007468462,"Od carne wilo Je Duin fleoue, L Wore.","and came into the livingroom , where",word
+0001.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.6388888888888888,1.1428571428571428,17,3,3,7,0,1,36,7,0.1852080998942256,0.24825709988363087,0.43346519977785647,0.43506629997864366,"Ad care wlio fe Buin fleOee, Lo Ware","and came into the livingroom , where",word
+0001.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.8055555555555556,1.0,27,2,0,6,1,0,36,7,3.3782999999821186,0.000108000123873353,3.378408000105992,3.3795809000730515,"O_ol
+CQ2
+ILko
+A8e
+Zui~PIck_i UJqiq","and came into the livingroom , where",region
+0001.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.7777777777777778,1.0,24,4,0,6,1,0,36,7,3.2103461001534015,0.23837179993279278,3.4487179000861943,3.4498719999101013,"O_ol
+CQ2
+iLko
+A8g
+Qui~}lawi Ulze","and came into the livingroom , where",region
+0001.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.75,1.4285714285714286,20,7,0,7,0,3,36,7,1.7592822001315653,0.0001205001026391983,1.7594027002342045,1.7616302000824362,"aLd
+Me
+10
+le
+5
+1
+COMe
+12
+1C
+w","and came into the livingroom , where",region
+0001.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.5555555555555556,1.0,9,8,3,6,1,0,36,7,1.1646836998406798,0.29740929999388754,1.4620929998345673,1.4640834000892937,"aLd
+iL10
+Me
+living100
+come
+wlee","and came into the livingroom , where",region
+0001.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.3055555555555556,0.2857142857142857,9,2,0,2,0,0,36,7,4.646263199858367,0.00012019998393952847,4.646383399842307,4.647744100075215,"and come into the European , where","and came into the livingroom , where",none
+0001.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.027777777777777776,0.2857142857142857,0,0,1,1,0,1,36,7,5.083236400038004,0.2379256000276655,5.321162000065669,5.322674200171605,"and came into the living room , where","and came into the livingroom , where",none
+0002.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.6363636363636364,1.1666666666666667,19,0,2,6,0,1,33,6,0.21645019995048642,0.00012640003114938736,0.2165765999816358,0.218329600058496,"H2OtMeF Qnol Neue Yleoo ag fay) ey,",Heather and Steve stood aghast at,word
+0002.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.6666666666666666,1.1666666666666667,18,2,2,6,0,1,33,6,0.17763429996557534,0.22673510015010834,0.4043694001156837,0.40677670016884804,"HQOMF Qnol Neue Ylooo ag fay) ey,",Heather and Steve stood aghast at,word
+0002.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.6363636363636364,1.1666666666666667,19,2,0,6,0,1,33,6,3.0644250998739153,0.00011539994738996029,3.0645404998213053,3.0656164998654276,"Hqallf @nq
+Kleue
+Ybos
+Oq lan
+a1",Heather and Steve stood aghast at,region
+0002.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.6363636363636364,1.0,18,3,0,6,0,0,33,6,3.0010561998933554,0.2316775000654161,3.2327336999587715,3.233720100019127,"Hqatlf Ond
+nlqu2
+Ybom
+Qqfan
+Q/",Heather and Steve stood aghast at,region
+0002.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.6060606060606061,1.3333333333333333,7,7,6,6,0,2,33,6,1.5872186999768019,0.00015480001457035542,1.5873734999913722,1.5894998000003397,"Heatle
+Neve
+Nood
+ag
+and
+lan
+L
+a1",Heather and Steve stood aghast at,region
+0002.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.30303030303030304,0.8333333333333334,7,3,0,5,0,0,33,6,0.9838070999830961,0.26953480020165443,1.2533419001847506,1.2549872000236064,"Heatler and
+Neve
+Nood
+aglan
+Ql",Heather and Steve stood aghast at,region
+0002.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.24242424242424243,0.5,6,2,0,3,0,0,33,6,5.199295099824667,0.00012940005399286747,5.19942449987866,5.200596299953759,Heather and Neue stood again on,Heather and Steve stood aghast at,none
+0002.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.24242424242424243,0.5,6,2,0,3,0,0,33,6,5.1360161998309195,0.2561063999310136,5.392122599761933,5.393333799904212,Heather and Neue stood again on,Heather and Steve stood aghast at,none
+0003.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.7435897435897436,1.0,25,4,0,7,1,0,39,8,0.2243882000911981,0.00013289996422827244,0.22452110005542636,0.22593059996142983,"yy ac NQuee. Ha COn2, OhoYy) ieleal","his entrance . He came , almost falling",word
+0003.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.7435897435897436,1.0,23,6,0,6,2,0,39,8,0.18299890006892383,0.2712912999559194,0.4542902000248432,0.4559492999687791,"VS ac Nare2. HA CQr2,0h.eN {oleae","his entrance . He came , almost falling",word
+0003.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.6923076923076923,1.0,14,13,0,6,2,0,39,8,3.7216640999540687,0.00012500002048909664,3.7217890999745578,3.7228081999346614,"Ya  Qlcccq
+Hq
+CQQ
+alon
+Jaly","his entrance . He came , almost falling",region
+0003.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.5897435897435898,0.75,14,9,0,4,2,0,39,8,3.7054218999110162,0.2648151000030339,3.97023699991405,3.9714207998476923,"YaQhiQccq
+He
+cQ_Q , alon
+tall)","his entrance . He came , almost falling",region
+0003.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.7692307692307693,1.125,24,6,0,8,0,1,39,8,1.6795598999597132,0.00011409982107579708,1.679673999780789,1.6817073000129312,"lis
+He
+bon
+echaLce.
+t
+COMl
+14
+a
+C","his entrance . He came , almost falling",region
+0003.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.4358974358974359,0.875,8,9,0,4,3,0,39,8,1.1905773999169469,0.30643070000223815,1.497008099919185,1.4988329000771046,"lis echalce. He
+cane,alon
+fa14","his entrance . He came , almost falling",region
+0003.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.10256410256410256,0.125,3,1,0,1,0,0,39,8,5.170130700105801,0.00014159991405904293,5.17027230001986,5.171896599931642,"his entrance . He came , album falling","his entrance . He came , almost falling",none
+0003.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.1794871794871795,0.25,5,2,0,2,0,0,39,8,5.101996599929407,0.27296560001559556,5.374962199945003,5.376497799996287,"his embrace . He came , album falling","his entrance . He came , almost falling",none
+0004.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.5405405405405406,1.1428571428571428,15,4,1,6,0,2,37,7,0.25262199994176626,0.00018239999189972878,0.252804399933666,0.2552843999583274,hLQOf i Oe Unga :aky We fle ; neck,"forward in an ungainly shuffle , neck",word
+0004.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.5405405405405406,1.0,15,5,0,6,0,1,37,7,0.18323269998654723,0.28447500010952353,0.46770770009607077,0.47051110002212226,KLQOl 1 Oc Ungarky We fle ; neck,"forward in an ungainly shuffle , neck",word
+0004.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.5945945945945946,1.0,16,6,0,6,1,0,37,7,3.948514899937436,0.00015059998258948326,3.9486654999200255,3.9498044000938535,"Lounq
+1< O_
+enga-ly
+Pcfle
+AQckc","forward in an ungainly shuffle , neck",region
+0004.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.4864864864864865,1.0,10,8,0,6,1,0,37,7,3.952704400056973,0.26745259994640946,4.220157000003383,4.221259899903089,"fowo
+I_ Q_
+enga-ly
+s'fle
+AQck","forward in an ungainly shuffle , neck",region
+0004.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.9459459459459459,2.4285714285714284,29,1,5,7,0,10,37,7,1.9759214001242071,0.00014229980297386646,1.976063699927181,1.9788466999307275,"l
+slc
++
+US,Ol
+Q
+1
+e
+IC
+Un
+P
+D
+n
+2
+C
+y
+C
+—","forward in an ungainly shuffle , neck",region
+0004.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.7837837837837838,1.0,2,27,0,1,6,0,37,7,1.1198752999771386,0.30204929993487895,1.4219245999120176,1.422586499946192,seftleneck,"forward in an ungainly shuffle , neck",region
+0004.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.10810810810810811,0.14285714285714285,2,2,0,1,0,0,37,7,5.620732000097632,0.00014829984866082668,5.620880299946293,5.6223286997992545,"found in an ungainly shuffle , neck","forward in an ungainly shuffle , neck",none
+0004.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.0,0.0,0,0,0,0,0,0,37,7,5.630574000068009,0.2832892001606524,5.913863200228661,5.915564600145444,"forward in an ungainly shuffle , neck","forward in an ungainly shuffle , neck",none
+0005.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.6388888888888888,1.1428571428571428,20,2,1,7,0,1,36,7,0.22515810001641512,0.00015610014088451862,0.22531420015729964,0.22663960000500083,"Myay) ord, Qreey oeng Lng fee ela |","thrust out , arms dangling loosely .",word
+0005.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.6666666666666666,1.1428571428571428,21,3,0,7,0,1,36,7,0.16663970006629825,0.271566100185737,0.43820580025203526,0.4399240000639111,"M{;aY) Crd, Qea ong Lag fo Sele |","thrust out , arms dangling loosely .",word
+0005.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.8611111111111112,1.2857142857142858,25,5,1,7,0,2,36,7,3.948197500081733,0.00014070002362132072,3.948338200105354,3.9494549999944866,"a0
+On
+OK
+Qe)
+@Cng_
+0oo
+2:{
+Je lc","thrust out , arms dangling loosely .",region
+0005.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.6666666666666666,1.0,16,8,0,6,1,0,36,7,3.775622099870816,0.28179959999397397,4.05742169986479,4.058428599964827,"KkiGn
+Oa
+Qi)
+@mnglci
+0o
+sely","thrust out , arms dangling loosely .",region
+0005.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.7777777777777778,2.142857142857143,23,4,1,7,0,8,36,7,1.7043515001423657,0.00015190010890364647,1.7045034002512693,1.7070436999201775,"/
+4
+n
+l
+l0o
+
+a
+dc
+S
+O
+a
+
+0
+-
+se
+D
+
+I","thrust out , arms dangling loosely .",region
+0005.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.6944444444444444,1.0,6,13,6,5,2,0,36,7,1.2028409999329597,0.40578519995324314,1.6086261998862028,1.6102634000126272,"1lin
+cangling
+loosely
+Ol, Q,J","thrust out , arms dangling loosely .",region
+0005.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.3888888888888889,0.5714285714285714,8,1,5,3,0,1,36,7,5.766408999916166,0.00016440008766949177,5.766573400003836,5.768278399948031,"themwell , and , arms changing loosely .","thrust out , arms dangling loosely .",none
+0005.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.16666666666666666,0.2857142857142857,5,1,0,2,0,0,36,7,5.196367499884218,0.2863213000819087,5.482688799966127,5.484145000111312,"their act , arms dangling loosely .","thrust out , arms dangling loosely .",none
+0006.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.6388888888888888,1.0,17,5,1,7,1,0,36,8,0.24633360002189875,0.00016359984874725342,0.246497199870646,0.24817140004597604,"|e, Obicolla, Po Oe Qa. self Gyo","Then , abruptly , he drew himself up",word
+0006.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.7222222222222222,1.125,21,1,4,8,0,1,36,8,0.17713269987143576,0.29365119989961386,0.4707838997710496,0.4723044999409467,"| Seu, Obivolka, Po Ob e& Bra. self Gyo","Then , abruptly , he drew himself up",word
+0006.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.7777777777777778,1.0,18,8,2,7,1,0,36,8,3.9956759000197053,0.00015490013174712658,3.9958308001514524,3.996970600215718,"abiplly t
+Hq
+Oliqu
+Qc_ Je
+Yrc!","Then , abruptly , he drew himself up",region
+0006.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.8611111111111112,1.0,22,7,2,5,3,0,36,8,3.957708999980241,0.32698110002093017,4.284690100001171,4.285863900091499,"abi-plly
+pq_Oiqu
+Qu_JeH <F
+Yry,","Then , abruptly , he drew himself up",region
+0006.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.7777777777777778,1.375,22,5,1,8,0,3,36,8,1.7712054001167417,0.0002413999754935503,1.7714468000922352,1.7734139999374747,"leL
+abc
+le
+deu
+lic
+1l
+I
+p
+de
+y
+C","Then , abruptly , he drew himself up",region
+0006.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.6111111111111112,1.0,13,7,2,8,0,0,36,8,1.205588199896738,0.3347672999370843,1.5403554998338223,1.5422457000240684,"I le,
+abuplly,
+deu lic set
+be
+1","Then , abruptly , he drew himself up",region
+0006.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.0,0.0,0,0,0,0,0,0,36,8,5.3290876999963075,0.00015069986693561077,5.329238399863243,5.332603299990296,"Then , abruptly , he drew himself up","Then , abruptly , he drew himself up",none
+0006.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.0,0.0,0,0,0,0,0,0,36,8,5.165626199916005,0.3194026998244226,5.485028899740428,5.486569699831307,"Then , abruptly , he drew himself up","Then , abruptly , he drew himself up",none
+0007.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.5333333333333333,0.8571428571428571,12,2,2,6,0,0,30,7,0.2230922000017017,0.0001718001440167427,0.22326400014571846,0.22449019993655384,Grol Caliedh oO. WR vey ApS of,and walked on the very tips of,word
+0007.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.5,1.0,12,2,1,7,0,0,30,7,0.17906340002082288,0.2304643001407385,0.40952770016156137,0.4105842001736164,Onet Calked ow We LOY Aio\ Of,and walked on the very tips of,word
+0007.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.6,1.0,17,1,0,7,0,0,30,7,3.1300597998779267,0.00027660001069307327,3.13033639988862,3.1312664998695254,"Onql
+Clked
+Oe
+Wq
+Losy)
+Kps
+04",and walked on the very tips of,region
+0007.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.4666666666666667,1.1428571428571428,13,1,0,7,0,1,30,7,3.0860516999382526,0.22554640006273985,3.3115981000009924,3.313253200147301,"Onq
+Cl ked
+Ox
+Wq
+Uesy Kips Of",and walked on the very tips of,region
+0007.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.6333333333333333,1.4285714285714286,15,2,2,6,0,4,30,7,1.5799829000607133,0.0001775999553501606,1.5801605000160635,1.5817996999248862,"and
+ual keal
+le
+/
+t
+OL
+1
+P
+1
+O",and walked on the very tips of,region
+0007.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.5,0.8571428571428571,3,9,3,5,1,0,30,7,0.9560128999873996,0.34644719981588423,1.3024600998032838,1.303812999976799,"ualked
+le
+vey
+lips
+OL
+of",and walked on the very tips of,region
+0007.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.06666666666666667,0.2857142857142857,2,0,0,2,0,0,30,7,4.70908089983277,0.0001368001103401184,4.70921769994311,4.710335700074211,and talked on the very lips of,and walked on the very tips of,none
+0007.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.03333333333333333,0.14285714285714285,1,0,0,1,0,0,30,7,4.694759499980137,0.23437710013240576,4.9291366001125425,4.930968299973756,and walked on the very lips of,and walked on the very tips of,none
+0008.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.65625,0.8571428571428571,15,6,0,5,1,0,32,7,0.24249720014631748,0.0003068000078201294,0.2428040001541376,0.24375019990839064,YS Joes He \heldeat 2) Quy,his toes . He stretched his arms,word
+0008.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.59375,0.8571428571428571,13,6,0,5,1,0,32,7,0.18036590004339814,0.333131100051105,0.5134970000945032,0.5144086999353021,Yi Joes He \helBdea YY Quy,his toes . He stretched his arms,word
+0008.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.8125,1.0,15,8,3,6,1,0,32,7,2.3465084999334067,0.00011479994282126427,2.346623299876228,2.347530100028962,"Joqj
+He
+Mizlcedl
+Da
+De)
+K;J",his toes . He stretched his arms,region
+0008.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.71875,0.8571428571428571,21,2,0,6,0,0,32,7,2.3911429001018405,0.3237029002048075,2.714845800306648,2.7161642001010478,"X;J
+Koqj .
+k2
+Miekaleql
+Ya
+Q&J",his toes . He stretched his arms,region
+0008.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.78125,1.2857142857142858,16,9,0,7,0,2,32,7,1.50811510020867,0.0005047998856753111,1.5086199000943452,1.5100024999119341,"He
+1cled
+l
+
+1
+A
+Ol
+
+e
+
+a
+U",his toes . He stretched his arms,region
+0008.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.71875,1.0,17,5,1,6,1,0,32,7,1.0515183999668807,0.3636342000681907,1.4151526000350714,1.4167402000166476,"lis
+He
+hij
+loes.
+Melcled
+QUJ",his toes . He stretched his arms,region
+0008.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.09375,0.2857142857142857,2,1,0,2,0,0,32,7,5.179041600087658,0.00012539979070425034,5.179166999878362,5.180341599974781,his does . He sketched his arms,his toes . He stretched his arms,none
+0008.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.09375,0.2857142857142857,2,1,0,2,0,0,32,7,5.134590700035915,0.3243523999117315,5.458943099947646,5.4601550998631865,his does . He sketched his arms,his toes . He stretched his arms,none
+0009.png,iam,Réelle,English,Tesseract,Original,handwritten,ok,0.896551724137931,1.75,20,6,0,4,0,3,29,4,0.21783230011351407,0.00031739985570311546,0.21814969996921718,0.21946749999187887,AQ P= 1 G20 £722 Ihy Ak,drawing-in great breaths that,word
+0009.png,iam,Réelle,English,Tesseract,Complet,handwritten,ok,0.8275862068965517,1.5,19,5,0,4,0,2,29,4,0.21214540000073612,0.23014810006134212,0.44229350006207824,0.44321619998663664,AIA MPC G20 Lv2a by Akay,drawing-in great breaths that,word
+0009.png,iam,Réelle,English,EasyOCR,Original,handwritten,ok,0.6896551724137931,1.25,17,2,1,4,0,1,29,4,3.0883100000210106,0.00017440016381442547,3.088484400184825,3.0892776001710445,"diawinp- i<
+Vsqa)ls
+Ako
+q,ml",drawing-in great breaths that,region
+0009.png,iam,Réelle,English,EasyOCR,Complet,handwritten,ok,0.5862068965517241,1.0,14,3,0,4,0,0,29,4,3.112649600021541,0.24664040002971888,3.35929000005126,3.3606547999661416,"dawic?-ic
+Qva Wspa)ls
+AYos",drawing-in great breaths that,region
+0009.png,iam,Réelle,English,PaddleOCR,Original,handwritten,ok,0.7931034482758621,2.0,19,4,0,4,0,4,29,4,1.803418600000441,0.00017079990357160568,1.8035893999040127,1.8050478000659496,"d1a
+l
+lls
+1la
+,Qa1
+QS
+
+C
+9",drawing-in great breaths that,region
+0009.png,iam,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.8620689655172413,1.0,22,3,0,4,0,0,29,4,1.0098821001593024,0.3269493000116199,1.3368314001709223,1.3384096999652684,"lealls
+1o
+diawinp-ic
+9,ea1",drawing-in great breaths that,region
+0009.png,iam,Réelle,English,TrOCR,Original,handwritten,ok,0.13793103448275862,0.25,3,1,0,1,0,0,29,4,5.162524099927396,0.00014150002971291542,5.1626655999571085,5.163651800015941,drawing-in good breaths that,drawing-in great breaths that,none
+0009.png,iam,Réelle,English,TrOCR,Complet,handwritten,ok,0.13793103448275862,0.25,3,1,0,1,0,0,29,4,5.141048799967393,0.2718078000470996,5.412856600014493,5.4139523999765515,drawing-in good breaths that,drawing-in great breaths that,none

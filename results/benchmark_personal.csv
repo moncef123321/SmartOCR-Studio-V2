@@ -1,0 +1,580 @@
+﻿image,source,condition,language,engine,mode,kind,status,CER,WER,substitutions,deletions,insertions,word_substitutions,word_deletions,word_insertions,characters,words,ocr_seconds,preprocess_seconds,total_seconds,wall_seconds,prediction,reference,granularity
+0000.png,personal,Réelle,Français,Tesseract,Original,printed,ok,0.01794453507340946,0.07446808510638298,1,0,10,3,0,4,613,94,0.7059021000750363,0.0005286999512463808,0.7064308000262827,0.9665556999389082,"PRÉ-TRAITEMENT DE L'IMAGE
+Q Cette phase a lieu juste après l’acquisition des images et a pour objectif
+d’améliorer la qualité de l’image en vue d’extraire l’information.
+Q Le temps de traitement est très important. C’est un facteur décisif, il doit
+être le plus petit possible.
+Q Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant.
+Q Les techniques de prétraitements les plus courantes :
+""La modification d’histogramme
+""La réduction du bruit par filtrage
+Dr. OMARI Mounir 13","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",word
+0000.png,personal,Réelle,Français,Tesseract,Complet,printed,ok,0.01794453507340946,0.07446808510638298,1,0,10,3,0,4,613,94,0.3067968001123518,0.39102390012703836,0.6978207002393901,0.9564249999821186,"PRÉ-TRAITEMENT DE L'IMAGE
+Q Cette phase a lieu juste après l’acquisition des images et a pour objectif
+d’améliorer la qualité de l’image en vue d’extraire l’information.
+Q Le temps de traitement est très important. C’est un facteur décisif, il doit
+être le plus petit possible.
+Q Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant.
+Q Les techniques de prétraitements les plus courantes :
+""La modification d’histogramme
+“La réduction du bruit par filtrage
+Dr. OMARI Mounir 13","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",word
+0000.png,personal,Réelle,Français,EasyOCR,Original,printed,ok,0.0636215334420881,0.18085106382978725,7,19,13,12,3,2,613,94,5.6138124000281096,0.0007221000269055367,5.614534500055015,12.852459799963981,"PRÉ-TRAITEMENT DE L'IMAGE
+Cette phase a lieu juste
+lacquisition des images et a pour objectif
+améliorer la qualité de limage en vue dextraire Tinformation.
+Le temps de traitement est très important. C'est un facteur décisif, il doit
+être le plus
+possible.
+Ceci implique que les opérateurs doivent être locaux, c'est-à-dire qu'ils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes
+'La modification d'histogramme
+'La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+après
+petit","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",region
+0000.png,personal,Réelle,Français,EasyOCR,Complet,printed,ok,0.0701468189233279,0.22340425531914893,5,23,15,15,3,3,613,94,4.991456500021741,0.35526540013961494,5.346721900161356,5.664462400134653,"PRÉ-TRAITEMENT DE L'IMAGE
+Cette
+phase
+a lieu juste
+lacquisition des images et a pour objectif
+améliorer la qualité de limage en vue dextraire linformation.
+Le temps de traitement est très important. C'est un facteur décisif, il doit
+être le plus
+possible
+Ceci implique que les opérateurs doivent être locauxs cest-à-dire quils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant:
+Les
+techniques de prétraitements les plus courantes
+'La modification dhistogramme
+'La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+après
+petit _","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",region
+0000.png,personal,Réelle,Français,PaddleOCR,Original,printed,ok,0.01468189233278956,0.09574468085106383,9,0,0,9,0,0,613,94,4.204745600000024,0.0005514000076800585,4.205297000007704,18.351984599838033,"PRÉ-TRAITEMENT DE L'IMAGE
+ Cette phase a lieu juste après l’acquisition des images et a pour objectif
+d'améliorer la qualité de l'image en vue d'extraire l'information.
+ Le temps de traitement est très important. C'est un facteur décisif, il doit
+être le plus petit possible.
+ Ceci implique que les opérateurs doivent être locaux, c'est-à-dire qu'ils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant.
+ Les techniques de prétraitements les plus courantes :
+La modification d'histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",region
+0000.png,personal,Réelle,Français,PaddleOCR,Complet,printed,ok,0.01631321370309951,0.0851063829787234,6,0,4,6,0,2,613,94,3.810758100124076,0.3570946000982076,4.167852700222284,4.486739200074226,"PRÉ-TRAITEMENT DE L'IMAGE
+ Cette phase a lieu juste après l’acquisition des images et a pour objectif
+d’améliorer la qualité de l’image en vue d’extraire l’information.
+□ Le temps de traitement est très important. C'est un facteur décisif, il doit
+être le plus petit possible.
+ Ceci implique que les opérateurs doivent être Iocaux, c’est-à-dire qu'ils
+doivent intervenir sur un nombre limité de pixels et essentiellement sur
+des pixels dans le voisinage proche du pixel courant.
+□ Les techniques de prétraitements les plus courantes :
+La modification d'histogramme
+La réduction du bruit par filtrage
+Dr. QMARI Mounir
+13","PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13
+",region
+0001.png,personal,Réelle,Français,Tesseract,Original,printed,ok,0.6842105263157895,0.8157894736842105,21,114,8,16,13,2,209,38,0.477566699963063,0.0011021001264452934,0.4786688000895083,0.49330170010216534,"1
+ee ee en 0 me 2e ee un en eu
+Especes
+ticket : 13988 - MARDI 1 DÉL 2026 - 18:08
+e votre visite
+Merci d","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",word
+0001.png,personal,Réelle,Français,Tesseract,Complet,printed,ok,0.2966507177033493,0.34210526315789475,5,57,0,5,8,0,209,38,0.23834279994480312,0.8553367999847978,1.093679599929601,1.1144322000909597,"N'ice
+TABLE : 1O Vendeur : oumaima
+| ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAH
+Ticket : 13988 - MARDI 1 DÉC 2026 - 19:06
+Merci de vatre visite","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",word
+0001.png,personal,Réelle,Français,EasyOCR,Original,printed,ok,0.41626794258373206,0.6578947368421053,45,26,16,19,6,0,209,38,17.734357699984685,0.0010802000761032104,17.735437900060788,17.763816399965435,"MAIA_CLUB
+AVENUE ""OqBA 7AG  19'AGDAL~RABAN
+W'ice ; 1990330000060
+TABLE
+10
+Vendeur
+ouia i/a
+18,00
+ESPRESSO
+TOTAL
+TTC
+18,00
+18,00
+DIRHAM
+Especes
+19,06
+13989
+Mardi
+1
+Ticket
+Merci
+de
+visite
+2026
+dÉC
+votre","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",region
+0001.png,personal,Réelle,Français,EasyOCR,Complet,printed,ok,0.27751196172248804,0.5789473684210527,18,25,15,16,4,2,209,38,16.388805700000376,0.785963200032711,17.174768900033087,17.20723700011149,"lA
+@DUB
+AVENUE OQBA MAà N3 AGDAL-RABAT
+N'ice
+; 1990330000060
+TABLE
+10
+Vendeur
+oula ila
+ESPRESSO
+18,,00
+TotaL
+TTC
+18 , OO
+18,00
+DIRHAM
+Especes
+Ticket
+13989
+HARdi
+1
+2026
+19,06
+Merci
+de votre visite
+DÉC","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",region
+0001.png,personal,Réelle,Français,PaddleOCR,Original,printed,ok,0.430622009569378,0.4473684210526316,56,18,16,10,4,3,209,38,6.071069999830797,0.001182700041681528,6.072252699872479,6.125736200017855,"MANIA
+CLUB
+N3 AGDAL-RABAT
+AVENUE OQBA MAG
+N'ice :1990330000060
+Vendeur : oumaima
+TABLE : 10
+18,00
+ESPRESSO
+18,00
+TTC
+TOTAL
+18,00 DIRHAM
+Especes
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+votre visite
+Merci de","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",region
+0001.png,personal,Réelle,Français,PaddleOCR,Complet,printed,ok,0.11961722488038277,0.13157894736842105,5,10,10,3,1,1,209,38,5.313183199847117,0.8633950999937952,6.176578299840912,6.233007299946621,"MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10
+Vendeur : oumaima
+ESPRESSO
+18,00
+1
+TTC
+TOTAL
+18,00
+18,00
+DIRHAM
+Especes
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite","MANIA CLUB
+AVENUE OQBA MAG N3 AGDAL-RABAT
+N'ice :1990330000060
+TABLE : 10 Vendeur : oumaima
+1 ESPRESSO 18,00
+TOTAL TTC 18,00
+Especes 18,00 DIRHAM
+Ticket : 13989 - MARDI 1 DÉC 2026 - 19:06
+Merci de votre visite
+",region
+0002.png,personal,Réelle,English,Tesseract,Original,printed,ok,0.015625,0.02197802197802198,9,1,0,2,0,0,640,91,0.6179720000363886,0.001109899953007698,0.6190818999893963,0.9247031998820603,"Computer vision tasks include methods for
+acquiring, processing, analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information, e.g. in the form of decisions.!!!!!
+(S1I4] ""Understanding"" in this context signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action. This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory.","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",word
+0002.png,personal,Réelle,English,Tesseract,Complet,printed,ok,0.0125,0.03296703296703297,6,2,0,2,0,1,640,91,0.3872996000573039,0.588008200051263,0.9753078001085669,1.289979900000617,"Computer vision tasks include methods for
+acquiring, processing, analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information, e.g. in the form of decisions. !I!
+[S1[4] ""Understanding"" in this context signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action. This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory.","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",word
+0002.png,personal,Réelle,English,EasyOCR,Original,printed,ok,0.01875,0.10989010989010989,8,0,4,7,0,3,640,91,13.25060010002926,0.0008827999699860811,13.251482899999246,15.52473789989017,"Computer vision tasks include methods for
+acquiring, processing; analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information; e.g: in the form of decisions. [IJ[2]
+[3][4]
+I
+Understanding""
+I
+in this context signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action: This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory:","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",region
+0002.png,personal,Réelle,English,EasyOCR,Complet,printed,ok,0.0109375,0.07692307692307693,7,0,0,6,0,1,640,91,12.896069600014016,0.575995999854058,13.472065599868074,13.75947429984808,"Computer vision tasks include methods for
+acquiring, processing, analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information, e.g: in the form of decisions [1J[2]
+[3J[4] ""Understanding'
+in this context
+signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action: This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory:","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",region
+0002.png,personal,Réelle,English,PaddleOCR,Original,printed,ok,0.0015625,0.01098901098901099,0,0,1,1,0,0,640,91,5.0615556999109685,0.0009614999871701002,5.062517199898139,7.290053900098428,"Computer vision tasks include methods for
+acquiring, processing, analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information, e.g. in the form of decisions.[1][2]
+[3][4]""
+""Understanding"" in this context signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action. This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory.","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",region
+0002.png,personal,Réelle,English,PaddleOCR,Complet,printed,ok,0.0,0.0,0,0,0,0,0,0,640,91,4.588780699996278,0.5870693998876959,5.175850099883974,5.531684899935499,"Computer vision tasks include methods for
+acquiring, processing, analyzing, and
+understanding digital images, and extraction of
+high-dimensional data from the real world in
+order to produce numerical or symbolic
+information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies
+the transformation of visual images into
+descriptions of the world that make sense to
+thought processes and can elicit appropriate
+action. This image understanding can be seen
+as the disentangling of symbolic information
+from image data using models constructed
+with the aid of geometry, physics, statistics,
+and learning theory.","Computer vision tasks include methods for acquiring, processing, analyzing, and understanding digital images, and extraction of high-dimensional data from the real world in order to produce numerical or symbolic information, e.g. in the form of decisions.[1][2]
+[3][4] ""Understanding"" in this context signifies the transformation of visual images into descriptions of the world that make sense to thought processes and can elicit appropriate action. This image understanding can be seen as the disentangling of symbolic information from image data using models constructed with the aid of geometry, physics, statistics, and learning theory.
+",region
+0003.png,personal,Réelle,Arabe,Tesseract,Original,printed,ok,0.4057142857142857,0.5769230769230769,17,54,0,5,9,1,175,26,0.15204259986057878,0.00023200013674795628,0.15227459999732673,0.16714109992608428,"الرؤية الحاسوبية!!! أو رؤية الحاسوب (الإنجليزية:
+0 ]نم20 ) هي إحدى مجالات علم الحاسوب؛
+الصور كما يفهمها الإنسان.[41131]2]","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",word
+0003.png,personal,Réelle,Arabe,Tesseract,Complet,printed,ok,0.14285714285714285,0.19230769230769232,23,2,0,5,0,0,175,26,0.13048269995488226,0.17803299985826015,0.3085156998131424,0.3301564999856055,"الرؤية الحاسوبية!! أو رؤية الحاسوب (الإنجليزية:
+50 عع]نام2077)) هي إحدى مجالات علم الحاسوب:
+تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى
+الصور كما يفهمها الإنسان.[41131]2]","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",word
+0003.png,personal,Réelle,Arabe,EasyOCR,Original,printed,ok,0.26285714285714284,0.5769230769230769,11,16,19,10,0,5,175,26,6.956213400000706,0.00011869985610246658,6.956332099856809,202.26555919996463,"الرؤية الحاسوبية 1٦[ أو رؤية الحاسوب ) الإنجليزية :
+Computer Vision ( هي إحدى مجالات علم الحاسوب
+محتوى
+تهدف إلى بناء تطبيقات ذكية قادرة على
+كما يفهمها الإنسان  ]2[]3[]4[
+فهم
+الصور","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",region
+0003.png,personal,Réelle,Arabe,EasyOCR,Complet,printed,ok,0.2857142857142857,0.5384615384615384,42,4,4,12,0,2,175,26,7.279845400014892,0.16436819988302886,7.444213599897921,7.465040099807084,"الرؤية الحاسوبية 1[ أورؤية الحاسوب )الإنجليزية:
+Computer Vision( هي إحدى مجالات علم
+محتوى
+تهدف إلى بناء تطبيقات ذكية قادرة على
+كما يفهمها الإنسان . ]2[]3[]4[
+الحاسوب
+فهم
+الصور","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",region
+0003.png,personal,Réelle,Arabe,PaddleOCR,Original,printed,ok,0.25142857142857145,0.38461538461538464,2,32,10,6,3,1,175,26,1.1833847998641431,9.900005534291267e-05,1.183483799919486,17.609470000024885,"الرؤية الحاسوبيةأو رؤية الحاسوبلإنجليزية
+ اmp هي إحدي مجالات علم الحاسوب
+تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى
+[4][3][2]
+الصور كما يفهمها الإنسان","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",region
+0003.png,personal,Réelle,Arabe,PaddleOCR,Complet,printed,ok,0.18857142857142858,0.3076923076923077,11,22,0,6,2,0,175,26,0.7584043999668211,0.1890012000221759,0.947405599988997,0.9782040000427514,"الرؤية الحاسوبية أو رؤية الحاسوبالإنجليزية
+٥أءز اmpuمC هي إحدي مجالات علم الحاسوب،
+تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى
+الصور كما يفهمهاالإنسان","الرؤية الحاسوبية[1] أو رؤية الحاسوب (الإنجليزية: Computer Vision) هي إحدى مجالات علم الحاسوب، تهدف إلى بناء تطبيقات ذكية قادرة على فهم محتوى الصور كما يفهمها الإنسان.[2][3][4]
+",region
+0004.png,personal,Réelle,English,Tesseract,Original,handwritten,ok,1.0,1.0,0,40,0,0,6,0,40,6,0.3486943000461906,0.0010476999450474977,0.3497419999912381,0.3497701999731362,,"computer Vision is an amazing technology
+",word
+0004.png,personal,Réelle,English,Tesseract,Complet,handwritten,ok,0.45,1.1666666666666667,8,6,4,5,0,2,40,6,0.1810801001265645,0.6411943000275642,0.8222744001541287,0.8234774000011384,"comouter Vision i Om OM
+Aechnebogy - °","computer Vision is an amazing technology
+",word
+0004.png,personal,Réelle,English,EasyOCR,Original,handwritten,ok,0.825,1.0,11,12,10,6,0,0,40,6,15.69917710009031,0.0011598998680710793,15.700336999958381,15.701350099872798,"Vision
+m
+@
+amo)""8
+Kechmels-ga
+comOuten","computer Vision is an amazing technology
+",region
+0004.png,personal,Réelle,English,EasyOCR,Complet,handwritten,ok,0.925,1.1666666666666667,33,2,2,6,0,1,40,6,13.55374430003576,0.777023599948734,14.330767899984494,14.33194259996526,"m
+Olm
+amcm8
+xechms
+comDuten
+Vsisn
+168593","computer Vision is an amazing technology
+",region
+0004.png,personal,Réelle,English,PaddleOCR,Original,handwritten,ok,0.0,0.0,0,0,0,0,0,0,40,6,4.78179410006851,0.0014070000033825636,4.783201100071892,4.78562210011296,"computer Vision is an amazing
+technology","computer Vision is an amazing technology
+",region
+0004.png,personal,Réelle,English,PaddleOCR,Complet,handwritten,ok,0.05,0.16666666666666666,2,0,0,1,0,0,40,6,4.0769541000481695,0.6556253000162542,4.732579400064424,4.734936000080779,"computer Vision is an amazing
+Aechmology","computer Vision is an amazing technology
+",region
+0005.png,personal,Réelle,Français,Tesseract,Original,printed,ok,0.05220883534136546,0.19444444444444445,27,18,7,24,2,2,996,144,0.40147919999435544,0.00024759978987276554,0.4017267997842282,1.1680009998381138,"ALSegitŒun sous-ensemble du traitement du signal décié aux images ot aux données dérivées comme la vidéo (par opposition aux
+Paries du traitement du signal consacrées à d'autres types de données : son et autres Signaux monodimensionnels notamment), tout
+21 opérant dans le domaine numérique (par opposition aux techniques analogiques de Iratoment du signal, comme la photographie)
+où la télévision traditionnelles).
+Dans le contexte de Ia vision arificioll, 1 traitement d'images 50 placo après les étapes d'acquisiion et de numérisation, assurant
+les transformations d'images et la parte de calcul permettant d'aller vers une interprétation des: images taïlées. Cette phase
+d'interprétation est d'ailleurs de plus on plus intégrée dans le traitement d'images, en faisant appel notamment à linteligence.
+rticiell pour manipuler des connaissances, principalement sur es informations dont on dispose à propos de ce quo représentent
+les images traitées (connaissance du « domaine ») fe
+ET","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",word
+0005.png,personal,Réelle,Français,Tesseract,Complet,printed,ok,0.15562248995983935,0.4513888888888889,98,53,4,60,2,3,996,144,0.32125009992159903,0.17927500000223517,0.5005250999238342,1.243753699818626,"Us'agit d'un sous-ensemble du traitement du signat dédié aux mages et aux donnéss dénvées comme 1 »-30+. {par opposibon aux
+parties du traitement du signal consacrées à d'autres 1ypes do dannces san el autres signaux Manodimensionnes Aotamment tou
+‘en opérant dans le domaine numérique (par apposilion aux techniques analogiques de Manet du sig comte 1à unigr ane
+ou la télousion lraditionnelles).
+Dans {6 contexte de La wrsion artificielle. le raitement d'images se place après les élapes d'acgunsiur at ge mwrmann. asSutant
+les transformati
+ns d'images el la partie de caleul permettant d'aller vers une intarpratahon des images treuoes Cate phase
+interprétation est d'ailours de plus en plus ntégrée dans le irailemenl dimagas. en faisant appot nolammant à lient
+stiicielle pour manipuler des connaissances, principalement sur les informalions dont on dispose à propos 2 98 que ""epresentent
+Le imanne irailéne loonnaissance du « domaine »).
+nee","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",word
+0005.png,personal,Réelle,Français,EasyOCR,Original,printed,ok,0.27710843373493976,0.4097222222222222,117,87,72,26,17,16,996,144,4.248351800022647,9.109987877309322e-05,4.24844289990142,4.994298399891704,"Il s'agit dun sous-ensemble du traitement du
+parties
+signal dédié aux images ct aux données dérivées comme la
+du traitement du signal consacrées
+d'autres
+video (par opposition aux
+en opérant dans
+types de données
+son et autres signaux monodimensionnets
+le domaine numérique (par opposition aux techniques _
+notamment) . tout
+ou la télévision traditionnelles) .
+analogiques de traitement du signal;, comme la photographie
+Dans le contexte de la vision artificielle; le traitement d'images se place
+les transformations
+après les étapes dacquisition et de numérisation, assurant
+dimages et la partie de calcul permettant d'aller vers une interprétation des images traitées .
+dinterprétation est dailleurs de plus en plus intégrée dans le traitement dimages
+Cette phase
+en faisant appel notamment
+Tintelligence
+artificielle pour manipuler des connaissances , principalement sur les informations 
+dont on dispose
+propos de ce que représentent
+les images traitées (connaissance du
+domaine","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",region
+0005.png,personal,Réelle,Français,EasyOCR,Complet,printed,ok,0.30522088353413657,0.75,189,100,15,90,18,0,996,144,5.733191099949181,0.18561639986000955,5.918807499809191,6.598142700036988,"lls'agit dun sous-onsemble du traltement du signal dedik aux Inages &t aux donnoos dorvégs comme
+opposilvon
+parlies du trailement du signal consacr6es
+dautres lypas do dannaes
+el autres SKgnaux manodimonsionnel) ntamment)   toxd
+en opérani dans
+domatne
+numerique (par opposilion aux techniques analogiques de "";llArtxI
+8101*4
+cMmb
+OkIiora[TtIF
+ou la telovision laditionnellas}
+Dans l0 contexte d0 la viskon artificiclle
+la Iraitement Timages s0 placa apres l0s elapos €acqufsIfua:
+14,/741' Isrf[IH.
+assurant
+les (ransfornations dimages 0l
+paria de calcul parneltant daller vers une Inlompratation das 1mag9s traltoes Cetle phaso
+dinterprélalion est jaillours de plus &n plus Intégréo dans
+Irailemenl jimagus
+Bn {alsani appo} nolammuni
+Fynu;nuh;
+manipulor des connaissances _
+princlpalament sur las infonalions dont 0n dispose
+pDpDS 08 48 Que
+Oyosonleni
+artilicielle pour
+IfnannS
+Irarkeas
+iconnaissance
+donaine
+Jux","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",region
+0005.png,personal,Réelle,Français,PaddleOCR,Original,printed,ok,0.0,0.0,0,0,0,0,0,0,996,144,2.5652918999549,0.00012420001439750195,2.5654160999692976,3.3667849998455495,"Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux
+parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout
+en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie
+ou la télévision traditionnelles).
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant
+les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase
+d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence
+artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent
+les images traitées (connaissance du « domaine »).","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",region
+0005.png,personal,Réelle,Français,PaddleOCR,Complet,printed,ok,0.14056224899598393,0.3611111111111111,70,67,3,40,11,1,996,144,2.2594961998984218,0.17989659984596074,2.4393927997443825,3.201612199889496,"ll s'agit d'un sous-ensemble du traitement du signat dédié aux images et aux donnóes dérvées comme a +-o - (par opposilion aux
+parlies du trailement du signal consacrées à d'autres lypes de donnees son el autres signaux monodimensionnets notamment)tout
+en opérant dans le domaine numérique (par opposilion aux techniques anatogiques de faitemeit du sigid.comme la ofhilogranhé
+ou la télóvision (raditionnelles).
+Dans le contexte de la vision artificrelle. le traitement d'images se place après les élapes d'acqusither: et de ,uistrin. assurant
+les transformations d'images el la partia de calcul permettant d'aller vers une inlorpratatron des images traitoes Cette phase
+d'interprélalion est d'aillours de plus en plus intégréo dans le Irailemenl d'imagas, en faisant appel nolammant a l'rileni;nth:e.
+artificielle pour manipuler des connaissances, principalement sur les informalions dont on dispose a propos de ce que représantent","Il s'agit d'un sous-ensemble du traitement du signal dédié aux images et aux données dérivées comme la vidéo (par opposition aux parties du traitement du signal consacrées à d'autres types de données : son et autres signaux monodimensionnels notamment), tout en opérant dans le domaine numérique (par opposition aux techniques analogiques de traitement du signal, comme la photographie ou la télévision traditionnelles).
+
+Dans le contexte de la vision artificielle, le traitement d'images se place après les étapes d'acquisition et de numérisation, assurant les transformations d'images et la partie de calcul permettant d'aller vers une interprétation des images traitées. Cette phase d'interprétation est d'ailleurs de plus en plus intégrée dans le traitement d'images, en faisant appel notamment à l'intelligence artificielle pour manipuler des connaissances, principalement sur les informations dont on dispose à propos de ce que représentent les images traitées (connaissance du « domaine »).
+",region

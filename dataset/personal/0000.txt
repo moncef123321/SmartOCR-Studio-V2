@@ -1,0 +1,9 @@
+PRÉ-TRAITEMENT DE L’IMAGE
+Cette phase a lieu juste après l’acquisition des images et a pour objectif d’améliorer la qualité de l’image en vue d’extraire l’information.
+Le temps de traitement est très important. C’est un facteur décisif, il doit être le plus petit possible.
+Ceci implique que les opérateurs doivent être locaux, c’est-à-dire qu’ils doivent intervenir sur un nombre limité de pixels et essentiellement sur des pixels dans le voisinage proche du pixel courant.
+Les techniques de prétraitements les plus courantes :
+La modification d’histogramme
+La réduction du bruit par filtrage
+Dr. OMARI Mounir
+13

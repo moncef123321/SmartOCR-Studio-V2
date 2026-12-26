@@ -1,0 +1,4 @@
+Facture de demonstration
+Produit : clavier USB
+Quantite : 12
+Total : 2400 MAD
